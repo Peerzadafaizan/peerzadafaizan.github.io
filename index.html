@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com 'sha256-LN2fA6azBzgjkxJUJr4se0crZnZwvcCnn22cZdE1zGE='; font-src 'self' https://fonts.gstatic.com; script-src 'sha256-bCjP5vx5pkshJw87TFknoUZ3t0gZk/8YmRdE3IfYewc=' 'sha256-TqeJmWjOcQ4DK0fXKGOvfHZcS20SPwjsAGlw0LBU0yI='; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; script-src 'sha256-bCjP5vx5pkshJw87TFknoUZ3t0gZk/8YmRdE3IfYewc=' 'sha256-TqeJmWjOcQ4DK0fXKGOvfHZcS20SPwjsAGlw0LBU0yI='; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -79,31 +79,31 @@
 <body>
 <style>
 :root {
-  --navy-950: #0a141f;
-  --navy-900: #0f1e30;
-  --navy-800: #172c42;
-  --navy-700: #22405d;
-  --teal-700: #0a615e;
-  --teal-600: #0d7d7a;
-  --teal-500: #12968f;
-  --teal-400: #35b3ab;
-  --gold-600: #8f6f2a;
-  --gold-500: #b08d3e;
-  --gold-400: #cba85e;
+  --navy-950: #10291c;
+  --navy-900: #173d2b;
+  --navy-800: #245438;
+  --navy-700: #356b45;
+  --teal-700: #315f35;
+  --teal-600: #477a43;
+  --teal-500: #6f9252;
+  --teal-400: #9bb777;
+  --gold-600: #94703a;
+  --gold-500: #b78b3e;
+  --gold-400: #d1ad64;
   --teal-text: var(--teal-600);
   --status-tint: 8%;
 
-  --bg: #f7f7f5;
-  --surface: #ffffff;
-  --border: #e3e2dc;
-  --border-strong: #8f8d80;
+  --bg: #f4f3e9;
+  --surface: #fffef8;
+  --border: #e4e1d3;
+  --border-strong: #8b927e;
 
-  --ink-900: #12181f;
-  --ink-700: #384452;
-  --ink-500: #5c6875;
-  --ink-400: #5e666d;
+  --ink-900: #17251b;
+  --ink-700: #3d4d3e;
+  --ink-500: #687365;
+  --ink-400: #788071;
 
-  --focus: #12968f;
+  --focus: #6f9252;
 
   --radius-sm: 6px;
   --radius-md: 10px;
@@ -287,6 +287,8 @@ section:first-of-type { border-top: none; }
 .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: start; }
 .about-copy p { color: var(--ink-700); margin-bottom: 16px; font-size: 1.02rem; line-height: 1.7; }
 .about-copy p:last-child { margin-bottom: 0; }
+.company-context { margin-top: 18px; padding: 15px 18px; border-left: 3px solid var(--gold-500); background: color-mix(in srgb, var(--teal-500) 7%, var(--surface)); border-radius: 0 var(--radius-md) var(--radius-md) 0; color: var(--ink-700); font-size: 0.92rem; line-height: 1.65; }
+.company-context strong { color: var(--navy-800); }
 .about-facts { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 6px 24px; }
 .about-fact { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
 .about-fact:last-child { border-bottom: none; }
@@ -459,14 +461,14 @@ section:first-of-type { border-top: none; }
     <div class="hero-grid" aria-hidden="true"></div>
     <div class="container hero-inner">
       <div>
-        <div class="hero-eyebrow"><span class="dot"></span><span class="eyebrow">Available for accounting &amp; bookkeeping engagements</span></div>
+        <div class="hero-eyebrow"><span class="dot"></span><span class="eyebrow">Senior Accountant · Fruit Master Agro Fresh Pvt. Ltd.</span></div>
         <h1>Peerzada Faizan <span class="accent">Ahmad</span></h1>
         <p class="hero-role">Senior Accountant <span class="sep">/</span> Tally Prime <span class="sep">/</span> GST <span class="sep">/</span> MIS Reporting <span class="sep">/</span> E-Commerce Accounting</p>
         <div class="hero-availability">
           <a href="#focus" class="uae-pill"><span class="dot" aria-hidden="true"></span>India + UAE Accounting Opportunities</a>
           <span class="hero-remote-note">Remote Bookkeeping &amp; Accounting Support</span>
         </div>
-        <p class="hero-lede">I work with the Head of Accounts on balance sheet finalization, MIS reporting and audit coordination, while managing day-to-day accounting, GST compliance and e-commerce accounting at Fruit Master Agro Fresh Pvt. Ltd.</p>
+        <p class="hero-lede">I support the finance function at Fruit Master Agro Fresh Pvt. Ltd., contributing to balance sheet finalisation, financial reporting, MIS, audit coordination, Tally Prime accounting, GST compliance and e-commerce reconciliations within an integrated horticulture supply-chain business.</p>
         <div class="hero-ctas">
           <a href="#contact" class="btn btn-primary">Contact Me</a>
           <a href="#projects" class="btn btn-outline">View My Work</a>
@@ -524,6 +526,7 @@ section:first-of-type { border-top: none; }
             <p>I'm a Senior Accountant based in Jammu &amp; Kashmir, currently working at Fruit Master Agro Fresh Pvt. Ltd. I bring over three years of experience across GST compliance, Tally Prime bookkeeping, financial reporting and e-commerce accounting.</p>
             <p>I work with the Head of Accounts on balance sheet finalization, MIS reporting and audit coordination. My day-to-day responsibilities include maintaining accurate books, ensuring GST compliance and supporting the financial reporting needs of the business.</p>
             <p>My work also covers e-commerce accounting and reconciliation, helping keep marketplace transactions, tax records and ledger entries aligned for review and reporting.</p>
+            <p class="company-context"><strong>Business context:</strong> Fruit Master operates across the horticulture supply chain, including orchard development, controlled-atmosphere storage, grading and packing, logistics, marketing and distribution. This is the operating environment behind my current accounting role.</p>
             <p>I hold a Bachelor's degree in Economics from the University of Kashmir, and previously worked as an Accountant and Data Entry Team Leader at Alrit and Associates.</p>
           </div>
         </div>
@@ -737,6 +740,7 @@ section:first-of-type { border-top: none; }
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Manage GST compliance, returns and related reconciliations.</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Support e-commerce accounting, transaction reconciliation and financial controls.</li>
             </ul>
+            <p class="company-context"><strong>Business context:</strong> Integrated farm-to-market horticulture operations, including orchard services, controlled-atmosphere storage, grading and packing, logistics and produce distribution.</p>
             <div class="tag-row">
               <span class="tag">Tally Prime</span>
               <span class="tag">GST Compliance</span>
